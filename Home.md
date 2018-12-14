@@ -1,0 +1,2 @@
+Welcome to the HelloWorld wiki!
+This project is to build A system which informs the TA that help is needed on one of the stations in the laboratory. There is a sonar sensor on each desk and when the student put his or her hand close to the sensor, station number of the desk will be sent to apps on the TA's computer. 
